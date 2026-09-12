@@ -31,10 +31,9 @@ Computer Science graduate student at **BITS Pilani**, focused on **backend engin
 
 ### 📊 GitHub Activity
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Chirantan17&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="150" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chirantan17&layout=compact&theme=tokyonight&hide_border=true" height="150" alt="Top Languages" />
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Chirantan17&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 
 ---
 
