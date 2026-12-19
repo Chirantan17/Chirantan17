@@ -1,30 +1,34 @@
-# Hi, I'm Chirantan Ghosh 👋
+# Hi, I'm Chirantan Ghosh 
 
-Computer Science graduate student at **BITS Pilani**, focused on **backend engineering, systems programming, and applied algorithms**. I build scalable backend services, multithreaded network applications, and cryptographic systems.
+Computer Science graduate student at **BITS Pilani**, focused on **backend engineering, systems programming, and applied algorithms**. I build scalable backend services, high-performance vector search engines, and real-time network telemetry pipelines.
 
 ---
 
 ### 🛠️ Technical Toolkit
 
-- **Languages:** C++, C, JavaScript, SQL, HTML5/CSS3
-- **Backend & Systems:** Node.js, Express.js, REST APIs, Socket Programming (TCP/IP)
-- **Databases & Tools:** MySQL, Git, GitHub, Linux, OpenRefine, Jira, Confluence
+- **Languages:** C++ (C++20), C, Python, SQL, JavaScript, HTML5/CSS3
+- **Backend & Systems:** FastAPI, WebSockets, Node.js, Express.js, REST APIs, Socket Programming (TCP/IP), AVX2/FMA SIMD, OpenMP
+- **Databases & Tools:** PostgreSQL/PostGIS (`pgvector`), MySQL, Git, GitHub Actions, Docker, Linux (WSL), Jira, Confluence
 - **Core CS:** Data Structures & Algorithms, Operating Systems, Computer Networks, DBMS, System Design
 
 ---
 
 ### 🚀 Featured Projects
 
-- **[Biometric Security System (Fuzzy Vault)](https://github.com/Chirantan17/biometric-fuzzy-vault)**  
-  *C++, Cryptography, Algorithms*  
-  Biometric authentication and template protection scheme implementing polynomial reconstruction and Reed-Solomon error-correction routines.
+- **[Hybrid Vector Metadata Retrieval](https://github.com/Chirantan17/hybrid-vector-metadata-retrieval)**  
+  *Python, PostgreSQL 16 (`pgvector`), FastAPI, all-MiniLM-L6-v2*  
+  Hybrid semantic and metadata retrieval engine indexing 1M Wikipedia chunks with `halfvec(384)` HNSW indexing (`m=16, ef_construction=64`), benchmarked for latency and recall.
 
-- **[Campus Last-Mile Delivery Architecture](https://github.com/Chirantan17/Campus-LAST-MILE-food-delivery-db-design)**  
-  *Python, Relational Databases, System Design*  
-  Spatiotemporal database schemas and low-latency backend design optimized for high-density campus food delivery workflows.
+- **[Multi-Probe Locality-Sensitive Hashing](https://github.com/Chirantan17/Multi-Probe-Locality-Sensitive-Hashing)**  
+  *C++20, AVX2 SIMD, OpenMP*  
+  High-performance multi-probe LSH vector search engine with margin-guided boundary probing, benchmarked on synthetic clusters and INRIA SIFT10K vectors with an interactive WebGL visualizer.
+
+- **[Spatio-Temporal Logistics Engine](https://github.com/Chirantan17/Spatio-Temporal-Logistics-Engine)**  
+  *Python, PostgreSQL/PostGIS, System Design*  
+  Spatiotemporal database schema, geofencing queries, and indexing benchmarks (B-Tree, BRIN, GiST) optimized for high-density campus food delivery workflows.
 
 - **[LoRaWAN Anomaly Detector](https://github.com/Chirantan17/lorawan-anomaly-detector)**  
-  *Python, Machine Learning, IoT Networks*  
+  *Python, FastAPI, WebSockets, XGBoost*  
   Real-time intrusion detection system (IDS) for LoRaWAN IoT networks utilizing physical RF layer features (RSSI, SNR, SF).
 
 ---
