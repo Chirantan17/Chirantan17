@@ -7,17 +7,17 @@ Computer Science graduate student at **BITS Pilani, Hyderabad**, focused on **sy
 ### 🛠️ Technical Toolkit
 
 - **Languages:** C++ (C++17/20), C, Python, SQL
-- **Systems & Distributed:** Linux / POSIX (TCP Sockets, Threads), AVX2/FMA SIMD, OpenMP, CMake, Vector Clocks, Chandy-Lamport, 2PL, Docker, GitHub Actions
-- **Databases & AI Infra:** PostgreSQL, PostGIS (GiST/BRIN, Range Partitioning, MVCC, `pgvector`), Vector Search (MP-LSH, HNSW), FastAPI, Scikit-Learn
+- **Systems & Distributed:** Linux / POSIX (TCP Sockets, Threads), AVX2/FMA SIMD, OpenMP, `perf`, CMake, Vector Clocks, Chandy-Lamport, 2PL, Docker, GitHub Actions
+- **Databases & AI Infra:** PostgreSQL, PostGIS (GiST/BRIN, Range Partitioning, MVCC, `pgvector`), Vector Search (MP-LSH, HNSW/Vamana Graphs), FastAPI, Scikit-Learn
 - **Core CS:** Data Structures & Algorithms, Operating Systems, Advanced Computer Architecture, Distributed Systems, Computer Networks, DBMS
 
 ---
 
 ### 🚀 Featured Projects
 
-- **[Multi-Probe Locality-Sensitive Hashing](https://github.com/Chirantan17/Multi-Probe-Locality-Sensitive-Hashing)**  
-  *C++20, AVX2 SIMD, OpenMP, CMake, SimHash*  
-  High-performance approximate nearest neighbor (ANN) vector search engine using cost-ranked perturbation routing, 32-byte aligned memory, and AVX2 intrinsics (`_mm256_fmadd_ps`)—achieving up to **4.3x speedup** over brute force while cutting index memory by **80%**.
+- **[Adaptive-LSH-Graph-ANN (v1.1.0)](https://github.com/Chirantan17/Adaptive-LSH-Graph-ANN)** · [Live Demo](https://chirantan17.github.io/Adaptive-LSH-Graph-ANN/)  
+  *C++20, AVX2/FMA SIMD, OpenMP, CMake, Linux perf, Docker (GHCR), GitHub Actions*  
+  Single-layer, cache-aligned (`alignas(64)`, 128-byte nodes) C++20 proximity graph with 64 global hubs, RNG diversity pruning, mean-centered MP-LSH entry routing, and AVX2/FMA L2 kernels (`l2_sq_avx2`). On **SIFT1M** (1M×128D, `ef_build=200`): **35.6% faster build** than `hnswlib` (`331.5 s` vs. `515.0 s`), **12.6% lower p99 latency** at `ef=256` (`1,376.6 µs` vs. `1,574.8 µs`), **27.1k QPS@16T**, and **0.886 R@10** (`ef=512`). Scaled to **GIST1M** (1M×960D, **0.663 R@10** at `ef=512`) with WSL2 `perf stat` profiling, 12/12 reproducibility suite, and CI/CD.
 
 - **[CausalKV-Distributed-Store](https://github.com/Chirantan17/CausalKV-Distributed-Store)**  
   *C++20, POSIX TCP Sockets, Vector Clocks, Chandy-Lamport, 2PL, WAL*  
@@ -36,7 +36,7 @@ Computer Science graduate student at **BITS Pilani, Hyderabad**, focused on **sy
 ### 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Chirantan17&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=Chirantan17&theme=tokyonight&hide_border=true" alt="GitHub Streak" />/hot//
 </p>
 
 ---
